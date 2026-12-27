@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "release_registry_verified": true,
+    "master_exact_download": true,
+    "inventory_has_325": true,
+    "inventory_first_page_25": true,
+    "inventory_pagination": true,
+    "inventory_title_search": true,
+    "inventory_no_false_playable": true,
+    "metadata_no_play_controls": true,
+    "no_page_errors": true
+  },
+  "passed": 9,
+  "total": 9
+}

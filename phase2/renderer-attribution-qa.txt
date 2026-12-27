@@ -1,0 +1,30 @@
+4/4 attribution checks passed: pending, rejected, missing, approved still
+{
+  "pending": {
+    "shotId": "S01",
+    "source": "procedural_parallax",
+    "layers": 4,
+    "progress": 0.12166930283489477
+  },
+  "rejected": {
+    "shotId": "S01",
+    "source": "procedural_parallax",
+    "layers": 4,
+    "progress": 0.12166930283489477
+  },
+  "rejectedMatches": true,
+  "approved": {
+    "shotId": "S01",
+    "source": "approved_still_single_plane",
+    "layers": 1,
+    "progress": 0.12166930283489477
+  },
+  "approvedDiffers": true,
+  "missing": {
+    "shotId": "S01",
+    "source": "procedural_parallax",
+    "layers": 4,
+    "progress": 0.12166930283489477
+  },
+  "missingMatches": true
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "mxtm.component-provenance/1",
+  "date": "2026-12-26",
+  "candidate_note": "Versions of deferred tools are observed candidate releases, not imported versions.",
+  "components": [
+    {
+      "origin": "https://github.com/mrdoob/three.js",
+      "license": "MIT",
+      "version": "r188",
+      "status": "deferred",
+      "reason": "Optional 3D; native projected 3D compass reduces payload."
+    },
+    {
+      "origin": "https://github.com/remotion-dev/remotion",
+      "license": "Remotion custom",
+      "version": "v4.0.551",
+      "status": "deferred",
+      "reason": "Free only under qualifying license; browser render telemetry; larger dependency footprint."
+    },
+    {
+      "origin": "https://github.com/greensock/GSAP",
+      "license": "GSAP custom",
+      "version": null,
+      "status": "deferred",
+      "reason": "Restrictions on competing visual animation builders; native deterministic transforms."
+    },
+    {
+      "origin": "https://github.com/motiondivision/motion",
+      "license": "MIT",
+      "version": null,
+      "status": "deferred",
+      "reason": "UI motion optional; no need for a second animation system."
+    },
+    {
+      "origin": "https://github.com/openai/whisper",
+      "license": "MIT",
+      "version": "v20250625",
+      "status": "deferred",
+      "reason": "Known narration text and measured timing avoid recognition model weight."
+    },
+    {
+      "origin": "https://github.com/airbnb/lottie-web",
+      "license": "MIT",
+      "version": null,
+      "status": "deferred",
+      "reason": "Optional vector asset adapter; not needed for POC."
+    },
+    {
+      "origin": "https://github.com/openai/shap-e",
+      "license": "MIT",
+      "version": null,
+      "status": "rejected-for-poc",
+      "reason": "Generative 3D model resource overhead; approved likeness cannot be replaced."
+    },
+    {
+      "origin": "https://github.com/Vanilagy/mediabunny",
+      "license": "MPL-2.0",
+      "version": "v1.66.8",
+      "status": "deferred",
+      "reason": "Optional muxing; media recorder feature probe and portable CLI fallback."
+    },
+    {
+      "origin": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+      "license": "MIT wrapper; underlying FFmpeg licenses separate",
+      "version": "v0.13.0",
+      "status": "deferred",
+      "reason": "Large WASM payload; native FFmpeg is preferred for fallback."
+    },
+    {
+      "origin": "https://github.com/juliangarnier/anime",
+      "license": "MIT",
+      "version": "v5.1.0",
+      "status": "deferred",
+      "reason": "Native frame-clock interpolation is enough."
+    },
+    {
+      "origin": "https://github.com/thewh1teagle/kokoro-onnx",
+      "license": "MIT",
+      "version": "0.4.9",
+      "status": "used-build-time",
+      "reason": "Offline narration, not shipped to browser."
+    },
+    {
+      "origin": "https://github.com/hexgrad/kokoro",
+      "license": "Apache-2.0",
+      "version": "v1.0",
+      "status": "used-build-time",
+      "reason": "Preferred am_michael at speed 1.2; model assets not distributed."
+    },
+    {
+      "origin": "https://github.com/FFmpeg/FFmpeg",
+      "license": "LGPL/GPL depending on build",
+      "version": "7.1.6-0+deb13u1",
+      "status": "used-build-time",
+      "reason": "Native CLI installed; no binary redistributed."
+    },
+    {
+      "origin": "https://github.com/microsoft/playwright-python",
+      "license": "Apache-2.0",
+      "version": "1.62.0",
+      "status": "used-build-time",
+      "reason": "Browser QA and frame generation."
+    },
+    {
+      "origin": "https://github.com/Sparticuz/chromium",
+      "license": "MIT wrapper; Chromium third-party licenses apply",
+      "version": "158.0.1",
+      "sha256_npm_tarball": "7501f4d7659320a25c86568246c2ca87f5517860fb4af0e165d67c2e940fb84e",
+      "status": "used-build-time",
+      "reason": "Bundled headless Chromium due official download denying access. Not shipped to users."
+    },
+    {
+      "origin": "https://github.com/python-pillow/Pillow",
+      "license": "HPND",
+      "version": "13.0.0",
+      "status": "used-build-time",
+      "reason": "QA image statistics."
+    },
+    {
+      "origin": "https://github.com/numpy/numpy",
+      "license": "BSD-3-Clause",
+      "version": "2.3.5",
+      "status": "used-build-time",
+      "reason": "Original audio assembly."
+    },
+    {
+      "origin": "https://github.com/scipy/scipy",
+      "license": "BSD-3-Clause",
+      "version": "1.17.0",
+      "status": "used-build-time",
+      "reason": "Procedural score source."
+    }
+  ],
+  "model_integrity": {
+    "origin": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0",
+    "artifacts": [
+      {
+        "name": "kokoro-v1.0.int8.onnx",
+        "sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb"
+      },
+      {
+        "name": "voices-v1.0.bin",
+        "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+      }
+    ]
+  },
+  "audio": "Original deterministic procedural score; no additional media samples."
+}

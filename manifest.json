@@ -1,0 +1,105 @@
+{
+  "title": "MXTM MOTION STUDIO \u2014 THE ATELIER THAT LEARNS TO MOVE",
+  "duration": 42,
+  "width": 360,
+  "height": 640,
+  "fps": 24,
+  "presenter": {
+    "video": "presenter.mp4",
+    "image": "presenter.jpg",
+    "start": 0,
+    "duration": 6,
+    "mode": "approved source motion; muted under new narration; no new lip-sync",
+    "approvalStatus": "pending"
+  },
+  "narration": "narration.mp3",
+  "music": "music.mp3",
+  "musicGain": 0.21,
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 8.219,
+      "chapter": "01 \u00b7 Identity",
+      "lines": [
+        "THE ATELIER",
+        "THAT LEARNS",
+        "TO MOVE"
+      ],
+      "subtitle": "Pirate First \u00b7 MXTM Technologies",
+      "scene": "presenter",
+      "spoken": "A workshop is not defined by the tools it possesses, but by what it can do with them. Welcome to the MXTM Motion Studio."
+    },
+    {
+      "start": 8.219,
+      "end": 16.587,
+      "chapter": "02 \u00b7 Repository",
+      "lines": [
+        "A LIVING",
+        "WORKSHOP"
+      ],
+      "subtitle": "Reusable intellectual capital",
+      "scene": "archive",
+      "spoken": "Here, a script becomes a sequence. A sequence becomes a scene. And a scene becomes a film, composed from instruments we already own."
+    },
+    {
+      "start": 16.587,
+      "end": 24.251,
+      "chapter": "03 \u00b7 Motion",
+      "lines": [
+        "THE BROWSER",
+        "IS OUR STAGE"
+      ],
+      "subtitle": "Motion \u00b7 timing \u00b7 sound",
+      "scene": "compass",
+      "spoken": "A single timeline conducts the typography, the camera, the light, the voice and the music. Every frame has a purpose."
+    },
+    {
+      "start": 24.251,
+      "end": 31.552,
+      "chapter": "04 \u00b7 Learn",
+      "lines": [
+        "RENDER.",
+        "INSPECT.",
+        "IMPROVE."
+      ],
+      "subtitle": "A cumulative production loop",
+      "scene": "loop",
+      "spoken": "When a production fails, we preserve the lesson. When it succeeds, we preserve the technique. The next film inherits both."
+    },
+    {
+      "start": 31.552,
+      "end": 42,
+      "chapter": "05 \u00b7 Identity",
+      "lines": [
+        "MXTM",
+        "TECHNOLOGIES"
+      ],
+      "subtitle": "We are better at getting better faster.",
+      "scene": "closing",
+      "spoken": "We are not trying to produce mediocrity faster. We are building an atelier that learns to move. MXTM Technologies. We are better at getting better faster."
+    }
+  ],
+  "voiceProfile": "Kokoro am_michael v1.0; Pirate First narration, speed 1.2",
+  "assetDependencies": [
+    {
+      "id": "mxtm.narration.m003",
+      "version": "v3",
+      "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+      "path": "narration.mp3"
+    },
+    {
+      "id": "mxtm.music.m003",
+      "version": "v3",
+      "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+      "path": "music.mp3"
+    },
+    {
+      "id": "mxtm.scene.compass",
+      "version": "v4",
+      "sha256": "ff92b5b48b3de6e195a26ff00aab721fe1e112d400b7750d1155300204c1ca21",
+      "path": "studio.js"
+    }
+  ],
+  "productionId": "m003-demo-v2",
+  "alternateProductionId": "m003-gold-v2"
+}

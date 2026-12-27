@@ -1,0 +1,30 @@
+{
+  "title": "MXTM Motion Studio",
+  "text": "\u2726\nMXTM TECHNOLOGIES / MANDATE 003\nMotion Studio\u2122\nLOCAL-FIRST \u00b7 POC\n\u25b6 Preview\n\u21b6 Restart\n00:00 / 00:42\n01 \u00b7 Identity\n02 \u00b7 Repository\n03 \u00b7 Motion\n04 \u00b7 Learn\n05 \u00b7 Identity\n\nTHE ATELIER THAT LEARNS TO MOVE\n\nA cinematic instrument, not a slideshow.\n\nCompose the film at any moment from a reusable timeline. Preview renders locally; export records the actual composition with narration and continuous music.\n\nProduction\nMandate 003 \u00b7 The Atelier\nAlternate \u00b7 Gold edition\nFORMAT\n9:16\nPREVIEW\n360p\nENGINE\nCanvas 2D\nRENDERER\nLive\n\nPresenter unavailable: approved reference required. Narration ready. Music ready.\n\nContinuous original music\nGenerate video on this device\nDownload verified MP4\nTranscript\nMP3 voice\nPromotional copy\n\nDevice rendering may take the length of the film. MP4 support varies by browser; WebM fallback is labeled.\n\nPermanent asset registry\nInspect production manifest\nQuality report and",
+  "presets": [
+    "Mandate 003 \u00b7 The Atelier",
+    "Alternate \u00b7 Gold edition"
+  ],
+  "no_horizontal_overflow": true,
+  "controls": [
+    "\u25b6 Preview",
+    "\u21b6 Restart",
+    "01 \u00b7 Identity",
+    "02 \u00b7 Repository",
+    "03 \u00b7 Motion",
+    "04 \u00b7 Learn",
+    "05 \u00b7 Identity",
+    "Generate video on this device",
+    "Download verified MP4",
+    "Transcript",
+    "MP3 voice",
+    "Promotional copy",
+    "Download registry JSON"
+  ],
+  "manifest_loaded": 42,
+  "preview_seek_time": "1.85",
+  "download_filename": "Motion-Studio-Demo.mp4",
+  "download_sha_match": true,
+  "download_decode": true,
+  "errors": []
+}

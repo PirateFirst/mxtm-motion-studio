@@ -1,0 +1,456 @@
+{
+  "schema": 2,
+  "assets": [
+    {
+      "id": "mxtm.presenter.approved",
+      "version": "v1",
+      "type": "video",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Owner-approved visual reference; actual asset awaited",
+      "visibility": "historical metadata",
+      "permissions": "No publication until verified owner-approved source",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.narration.m003",
+      "version": "v1",
+      "type": "audio",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "MXTM commissioned narration; Kokoro voice profile when available",
+      "visibility": "historical metadata",
+      "permissions": "Use for commissioned production only",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.music.m003",
+      "version": "v1",
+      "type": "audio",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Original soundtrack for commissioned demonstration",
+      "visibility": "historical metadata",
+      "permissions": "Use for commissioned production only",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.scene.compass",
+      "version": "v1",
+      "type": "code",
+      "path": null,
+      "sha256": "77626bb03c66d9f65698274e28cc749d2db6a50f27244992bbc8978fad3f7188",
+      "bytes": 13467,
+      "provenance": "Original projected geometry and Canvas timeline",
+      "visibility": "historical metadata",
+      "permissions": "MXTM demonstration source",
+      "status": "approved-for-demo",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.production.m003",
+      "version": "v1",
+      "type": "manifest",
+      "path": null,
+      "sha256": "69e727eeb916b9be875996de485237b6271d8f56aaa054b5089074c05790bfcd",
+      "bytes": 1095,
+      "provenance": "Commissioned production specification",
+      "visibility": "historical metadata",
+      "permissions": "MXTM demonstration source",
+      "status": "approved-for-demo",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.export.m003",
+      "version": "v1",
+      "type": "video",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Reproducible Canvas frame render and audio mix",
+      "visibility": "historical metadata",
+      "permissions": "MXTM public demonstration",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.narration.m003",
+      "version": "v2",
+      "type": "audio",
+      "path": null,
+      "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+      "bytes": 416204,
+      "provenance": "MXTM commissioned narration; Kokoro voice profile when available",
+      "visibility": "historical metadata",
+      "permissions": "Use for commissioned production only",
+      "status": "approved-for-demo",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.music.m003",
+      "version": "v2",
+      "type": "audio",
+      "path": null,
+      "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+      "bytes": 720908,
+      "provenance": "Original soundtrack for commissioned demonstration",
+      "visibility": "historical metadata",
+      "permissions": "Use for commissioned production only",
+      "status": "approved-for-demo",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.production.m003",
+      "version": "v2",
+      "type": "manifest",
+      "path": null,
+      "sha256": "fe727cf8fc611592c3ff401a05461fae8307df1076a44eab5dd562dfd4f9a966",
+      "bytes": 2498,
+      "provenance": "Commissioned production specification",
+      "visibility": "historical metadata",
+      "permissions": "MXTM demonstration source",
+      "status": "approved-for-demo",
+      "approval": null,
+      "supersedes": null,
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.presenter.approved",
+      "version": "v2",
+      "sha256": null,
+      "bytes": 0,
+      "type": "video",
+      "path": null,
+      "visibility": "not distributed",
+      "permissions": "Owner approval required",
+      "provenance": "Owner-approved visual reference, unavailable; no substitute",
+      "status": "pending",
+      "approval": null,
+      "supersedes": "v1",
+      "usedBy": [],
+      "lifecycle": "current"
+    },
+    {
+      "id": "mxtm.narration.m003",
+      "version": "v3",
+      "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+      "bytes": 416204,
+      "type": "audio",
+      "path": "narration.mp3",
+      "visibility": "public demo",
+      "permissions": "Commissioned demonstration only",
+      "provenance": "Original commissioned Kokoro am_michael v1.0 1.2x narration",
+      "status": "approved",
+      "approval": {
+        "author": "Pirate First commission / Dotty production",
+        "date": "2026-12-26",
+        "scope": "Mandate 003 demonstration"
+      },
+      "supersedes": "v2",
+      "usedBy": [
+        "m003-baseline-v1",
+        "m003-demo-v2",
+        "m003-gold-v2"
+      ],
+      "lifecycle": "current"
+    },
+    {
+      "id": "mxtm.music.m003",
+      "version": "v3",
+      "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+      "bytes": 720908,
+      "type": "audio",
+      "path": "music.mp3",
+      "visibility": "public demo",
+      "permissions": "Commissioned demonstration only",
+      "provenance": "Original commissioned procedural soundtrack, no external recordings",
+      "status": "approved",
+      "approval": {
+        "author": "Pirate First commission / Dotty production",
+        "date": "2026-12-26",
+        "scope": "Mandate 003 demonstration"
+      },
+      "supersedes": "v2",
+      "usedBy": [
+        "m003-baseline-v1",
+        "m003-demo-v2",
+        "m003-gold-v2"
+      ],
+      "lifecycle": "current"
+    },
+    {
+      "id": "mxtm.scene.compass",
+      "version": "v2",
+      "sha256": "91415e9908efc116c9955a47f75b4720291d8016e488812a40c81390af6372af",
+      "bytes": 13921,
+      "type": "code",
+      "path": "baseline-v1/studio.js",
+      "visibility": "public demo",
+      "permissions": "MXTM demonstration source",
+      "provenance": "Original perspective projected geometry and Canvas timeline",
+      "status": "approved",
+      "approval": {
+        "author": "Dotty implementation",
+        "date": "2026-12-26",
+        "scope": "Mandate 003 demonstration"
+      },
+      "supersedes": "v1",
+      "usedBy": [
+        "m003-baseline-v1"
+      ],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.export.m003",
+      "version": "v2",
+      "sha256": null,
+      "bytes": 0,
+      "type": "video",
+      "path": null,
+      "visibility": "not distributed",
+      "permissions": "MXTM public demonstration",
+      "provenance": "Reproducible Canvas frame render; QA before distribution",
+      "status": "pending",
+      "approval": null,
+      "supersedes": "v1",
+      "usedBy": [],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.scene.compass",
+      "version": "v3",
+      "sha256": "a0327d9622c465c07a9381d2c97a62d623e0c063d9d9d6d768989f6634b6ea3c",
+      "bytes": 14377,
+      "type": "code",
+      "path": "studio-render-v2.js",
+      "visibility": "public demo",
+      "permissions": "MXTM demonstration source",
+      "provenance": "Original perspective projected geometry and Canvas timeline",
+      "status": "approved",
+      "approval": {
+        "author": "Dotty implementation",
+        "date": "2026-12-26",
+        "scope": "Mandate 003 demonstration"
+      },
+      "supersedes": "v2",
+      "usedBy": [
+        "m003-demo-v2-render"
+      ],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.export.m003",
+      "version": "v3",
+      "sha256": "8e2bf2d8351f86ad27e3f9538c7094317ecee036dae214aac74e71882bcf3bc4",
+      "bytes": 2087429,
+      "path": "baseline-v1/Motion-Studio-Demo.mp4",
+      "type": "video",
+      "visibility": "archive",
+      "permissions": "Mandate 003 neutral demo, review not final master approval",
+      "provenance": "Browser Canvas renderer + FFmpeg mix",
+      "status": "qa-verified-baseline",
+      "approval": null,
+      "supersedes": "v2",
+      "usedBy": [
+        "m003-baseline-v1"
+      ],
+      "lifecycle": "superseded"
+    },
+    {
+      "id": "mxtm.export.m003",
+      "version": "v4",
+      "sha256": "f30bafe6bbdf45a2a16b46c190141c8f090b0398b69edf6acf7b28185a674e32",
+      "bytes": 2038819,
+      "path": "Motion-Studio-Demo.mp4",
+      "type": "video",
+      "visibility": "public demo",
+      "permissions": "Mandate 003 neutral demo, review not final master approval",
+      "provenance": "Browser Canvas renderer + FFmpeg mix",
+      "status": "qa-verified-owner-review-pending",
+      "approval": null,
+      "supersedes": "v3",
+      "usedBy": [
+        "m003-demo-v2"
+      ],
+      "lifecycle": "current"
+    },
+    {
+      "id": "mxtm.scene.compass",
+      "version": "v4",
+      "sha256": "ff92b5b48b3de6e195a26ff00aab721fe1e112d400b7750d1155300204c1ca21",
+      "bytes": 14835,
+      "type": "code",
+      "path": "studio.js",
+      "visibility": "public demo",
+      "permissions": "MXTM demonstration source",
+      "provenance": "Original perspective projected geometry and Canvas timeline",
+      "status": "approved",
+      "approval": {
+        "author": "Dotty under Mandate 003 higher-priority validation-only correction",
+        "date": "2026-12-26",
+        "scope": "Current browser preview and on-device export"
+      },
+      "supersedes": "v3",
+      "usedBy": [
+        "m003-demo-v2",
+        "m003-gold-v2"
+      ],
+      "lifecycle": "current"
+    }
+  ],
+  "productions": [
+    {
+      "id": "m003-baseline-v1",
+      "manifest": "baseline-v1/manifest.json",
+      "manifest_sha256": "1ed4e7ec7a7525304c763d53dea57124016f7079572dc84d946508a6bdc2e24a",
+      "dependencies": [
+        {
+          "id": "mxtm.narration.m003",
+          "version": "v3",
+          "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+          "path": "narration.mp3"
+        },
+        {
+          "id": "mxtm.music.m003",
+          "version": "v3",
+          "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+          "path": "music.mp3"
+        },
+        {
+          "id": "mxtm.scene.compass",
+          "version": "v2",
+          "sha256": "91415e9908efc116c9955a47f75b4720291d8016e488812a40c81390af6372af",
+          "path": "studio.js"
+        }
+      ],
+      "archive": "Motion-Studio-Baseline-v1.zip",
+      "archive_sha256": "353dd09dad323ad09a3191ec70a50f8f6abd2fa9be38f107fc084dcb242cb215"
+    },
+    {
+      "id": "m003-demo-v2",
+      "manifest": "manifest.json",
+      "manifest_sha256": "cd26773a1550a2653f2977ac4c800f4f9580f8b9de189960d3eb4f623f15a13a",
+      "dependencies": [
+        {
+          "id": "mxtm.narration.m003",
+          "version": "v3",
+          "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+          "path": "narration.mp3"
+        },
+        {
+          "id": "mxtm.music.m003",
+          "version": "v3",
+          "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+          "path": "music.mp3"
+        },
+        {
+          "id": "mxtm.scene.compass",
+          "version": "v4",
+          "sha256": "ff92b5b48b3de6e195a26ff00aab721fe1e112d400b7750d1155300204c1ca21",
+          "path": "studio.js"
+        }
+      ],
+      "render_manifest_sha256": "64a7828f4ae0764497a9a74b726f7cca8dcb23416023d39d1a76cc808007e2bb",
+      "render_dependencies": [
+        {
+          "id": "mxtm.narration.m003",
+          "version": "v3",
+          "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+          "path": "narration.mp3"
+        },
+        {
+          "id": "mxtm.music.m003",
+          "version": "v3",
+          "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+          "path": "music.mp3"
+        },
+        {
+          "id": "mxtm.scene.compass",
+          "version": "v3",
+          "sha256": "a0327d9622c465c07a9381d2c97a62d623e0c063d9d9d6d768989f6634b6ea3c",
+          "path": "studio.js"
+        }
+      ],
+      "validation_only_change": "v4 browser registry/security checks only; composition geometry, times, audio unchanged"
+    },
+    {
+      "id": "m003-gold-v2",
+      "manifest": "manifest.json",
+      "manifest_sha256": "cd26773a1550a2653f2977ac4c800f4f9580f8b9de189960d3eb4f623f15a13a",
+      "dependencies": [
+        {
+          "id": "mxtm.narration.m003",
+          "version": "v3",
+          "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+          "path": "narration.mp3"
+        },
+        {
+          "id": "mxtm.music.m003",
+          "version": "v3",
+          "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+          "path": "music.mp3"
+        },
+        {
+          "id": "mxtm.scene.compass",
+          "version": "v4",
+          "sha256": "ff92b5b48b3de6e195a26ff00aab721fe1e112d400b7750d1155300204c1ca21",
+          "path": "studio.js"
+        }
+      ],
+      "variant": "alternate",
+      "master_status": "not separately encoded; interactive palette and device export available",
+      "render_dependencies": [
+        {
+          "id": "mxtm.narration.m003",
+          "version": "v3",
+          "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+          "path": "narration.mp3"
+        },
+        {
+          "id": "mxtm.music.m003",
+          "version": "v3",
+          "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+          "path": "music.mp3"
+        },
+        {
+          "id": "mxtm.scene.compass",
+          "version": "v3",
+          "sha256": "a0327d9622c465c07a9381d2c97a62d623e0c063d9d9d6d768989f6634b6ea3c",
+          "path": "studio.js"
+        }
+      ],
+      "validation_only_change": "v4 browser registry/security checks only; composition geometry, times, audio unchanged"
+    }
+  ]
+}

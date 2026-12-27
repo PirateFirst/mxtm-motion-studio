@@ -1,0 +1,28 @@
+{
+  "tests": {
+    "viewport_360": true,
+    "viewport_390": true,
+    "viewport_430": true,
+    "viewport_1280": true,
+    "five_shots": true,
+    "seek_shot": true,
+    "gpt_blocked_without_consent": true,
+    "gpt_does_not_approve_flow": true,
+    "package_draft_separate_scopes": true,
+    "image_pending_not_bound": true,
+    "gpt_start_frame_not_bound": true,
+    "package_reviewed_exact": true,
+    "approved_exact_clip_bound": true,
+    "rejection_preserves_bound_clip": true,
+    "local_persistence": true,
+    "asset_discovery_search": true,
+    "evaluation": true,
+    "preview_advances": true,
+    "no_page_errors": true
+  },
+  "passed": 19,
+  "total": 19,
+  "providerCalls": 0,
+  "fixture": "Synthetic local media only; not public or user media.",
+  "limits": "Android viewport/touch emulation, not physical device."
+}

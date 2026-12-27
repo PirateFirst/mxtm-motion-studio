@@ -1,0 +1,26 @@
+{
+  "file": "MXTM-Phase-II-2026-12-27T04-30-04-778Z.mp4",
+  "bytes": 4733272,
+  "sha256": "18e6a499a3e3e98918f8eecac7e124e5b8b7d7c7cf83d3c9e498229fbb606641",
+  "duration": 41.984533,
+  "streams": [
+    {
+      "codec_name": "vp9",
+      "codec_type": "video",
+      "width": 360,
+      "height": 640,
+      "duration": "41.984533"
+    },
+    {
+      "codec_name": "opus",
+      "codec_type": "audio",
+      "width": null,
+      "height": null,
+      "duration": "41.971062"
+    }
+  ],
+  "decode": true,
+  "status": "Generated MP4 locally \u00b7 4622 KiB \u00b7 SHA 18e6a499a3e3. No automatic publication. Master MP4 compatibility varies by codec.",
+  "providerCalls": 0,
+  "pass": true
+}

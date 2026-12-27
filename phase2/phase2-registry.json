@@ -1,0 +1,784 @@
+{
+  "schema": 1,
+  "phase1": {
+    "commit": "0fb9ce10776846264c19d7dfcba404dc6c4380d0",
+    "registrySha256": "4759382b6580e492e3160ac65cb82a753f9c10341360a3dbda2f3eb96947c082"
+  },
+  "assets": [
+    {
+      "id": "mxtm.narration.m003",
+      "version": "v3",
+      "type": "audio",
+      "path": "narration.mp3",
+      "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1",
+      "bytes": 416204,
+      "provenance": "Exact previously approved Phase I narration; source registry.json at 0fb9ce1",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Accepted Phase I; authorized Phase II reuse",
+        "creativeAcceptance": "Phase I technical baseline accepted only"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-procedural-v1"
+      ],
+      "settings": {
+        "voice": "Kokoro Michael",
+        "speed": 1.2
+      }
+    },
+    {
+      "id": "mxtm.music.m003",
+      "version": "v3",
+      "type": "audio",
+      "path": "music.mp3",
+      "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c",
+      "bytes": 720908,
+      "provenance": "Existing original Phase I score; no new music generation or external music fetching",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Accepted Phase I; authorized Phase II reuse",
+        "creativeAcceptance": "Phase I technical baseline accepted only"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-procedural-v1"
+      ],
+      "settings": {
+        "continuous": true
+      }
+    },
+    {
+      "id": "mxtm.m003.phase1.master",
+      "version": "v2",
+      "type": "video",
+      "path": "Motion-Studio-Demo.mp4",
+      "sha256": "f30bafe6bbdf45a2a16b46c190141c8f090b0398b69edf6acf7b28185a674e32",
+      "bytes": 2038819,
+      "provenance": "Accepted Phase I master; exact source for preserved audio stream",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Accepted Phase I; authorized Phase II reuse",
+        "creativeAcceptance": "Phase I technical baseline accepted only"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-procedural-v1",
+        "m003-phase2-compass-study-v2"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.m003.narration.cues",
+      "version": "v1",
+      "type": "data",
+      "path": "narration-cues.json",
+      "sha256": "7c68eb50d7379dd045bdd8b80fb16c078f019018e08c139e3ea73ca927564f00",
+      "bytes": 1348,
+      "provenance": "Time-coded Phase I narration",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Accepted Phase I; authorized Phase II reuse",
+        "creativeAcceptance": "Phase I technical baseline accepted only"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-procedural-v1"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.m003.phase2.plan",
+      "version": "v1",
+      "type": "storyboard",
+      "path": "phase2/plan.json",
+      "sha256": "4cfd5e2ff847769127b2159f1a435ce749bbe13fb9ea472c8c85eea02a2fbc46",
+      "bytes": 24360,
+      "provenance": "Narration-driven five-shot storyboard; generation approvals pending",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-procedural-v1"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.m003.phase2.renderer",
+      "version": "v1",
+      "type": "code",
+      "path": "phase2/renderer.js",
+      "sha256": "12aa386c10287d9fe568dd1dd4b6a37ce0057cdc098789d496f644295735fe53",
+      "bytes": 17414,
+      "provenance": "Original deterministic layered Canvas procedural depth; no generated footage",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-procedural-v1"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.m003.phase2.render_proof",
+      "version": "v1",
+      "type": "code",
+      "path": "phase2/render_proof.py",
+      "sha256": "b907c83ed1e94775c847cc91074f07807b802d35c59fe4429f5f29b41d87614b",
+      "bytes": 9247,
+      "provenance": "Reproducible browser frames rendered and encoded by FFmpeg",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-procedural-v1"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.m003.phase2.master",
+      "version": "v3",
+      "type": "video",
+      "path": "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v3.mp4",
+      "sha256": "cbab8864bf01e612802c97699d55c098d404b0b5fc4c7371e1695cdaf760f6c8",
+      "bytes": 1924906,
+      "provenance": "New procedural parallax proof, not a presenter/Flow film",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "qa-verified-owner-review-pending",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-procedural-v1"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.presenter.canonical",
+      "version": "pending",
+      "type": "presenter",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Exact approved frontal source identified but bytes unavailable. No silent substitution.",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.phase2.S01.start",
+      "version": "pending",
+      "type": "image",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "GPT starting frame not generated; explicit per-image authorization required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S01",
+        "promptSha256": "88696db103d111304d36cca935ea6e6bc88481c3781fa2d5cebcbb7ef53e9d0b"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S01.flow",
+      "version": "pending",
+      "type": "video",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Flow clip not generated; separate authorization and inspected exact start frame required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S01",
+        "promptSha256": "fd86261091f5412ac585cb8751c59875862bf72934d93fa8a647e68d74ec4e36",
+        "dependsOn": "mxtm.phase2.S01.start"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S02.start",
+      "version": "pending",
+      "type": "image",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "GPT starting frame not generated; explicit per-image authorization required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S02",
+        "promptSha256": "34236cb0a2866339f9260b67a5b147cb7e08a3b734d338b0d2f8f1e63e0bfb16"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S02.flow",
+      "version": "pending",
+      "type": "video",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Flow clip not generated; separate authorization and inspected exact start frame required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S02",
+        "promptSha256": "a6c8aa6817de2a9c49c27860d4ff0b4267d363370a533c9d3bc812b5e5640668",
+        "dependsOn": "mxtm.phase2.S02.start"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S03.start",
+      "version": "pending",
+      "type": "image",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "GPT starting frame not generated; explicit per-image authorization required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S03",
+        "promptSha256": "d78c775e3efd86a949aab8a377355b1b453d79fd07e855f2e2a3741040d8817c"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S03.flow",
+      "version": "pending",
+      "type": "video",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Flow clip not generated; separate authorization and inspected exact start frame required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S03",
+        "promptSha256": "57d70f38ee98d268aa5e0f277575422427de6cf71ef7238da44d9a56debecd74",
+        "dependsOn": "mxtm.phase2.S03.start"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S04.start",
+      "version": "pending",
+      "type": "image",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "GPT starting frame not generated; explicit per-image authorization required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S04",
+        "promptSha256": "43ff672faf2fe26d16c9e377f49a4c95a678893c9b0b0b158f320066e28eb25a"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S04.flow",
+      "version": "pending",
+      "type": "video",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Flow clip not generated; separate authorization and inspected exact start frame required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S04",
+        "promptSha256": "1bee3e8c00688a81512dd30a842f3dbabed2f421cd0b37002141be87112c78b9",
+        "dependsOn": "mxtm.phase2.S04.start"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S05.start",
+      "version": "pending",
+      "type": "image",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "GPT starting frame not generated; explicit per-image authorization required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S05",
+        "promptSha256": "7aaf26ad18081e398be17225878f90506c3385f2a09a8cc79bfb46b8b3d2c842"
+      }
+    },
+    {
+      "id": "mxtm.phase2.S05.flow",
+      "version": "pending",
+      "type": "video",
+      "path": null,
+      "sha256": null,
+      "bytes": 0,
+      "provenance": "Flow clip not generated; separate authorization and inspected exact start frame required",
+      "visibility": "not-distributed",
+      "permissions": "No automatic selection or publication",
+      "status": "pending",
+      "approval": null,
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [],
+      "settings": {
+        "shotId": "S05",
+        "promptSha256": "f6f1dc866820cc60d26821f19e3e03cee782f92abc55eb1946187db64b5c4c3f",
+        "dependsOn": "mxtm.phase2.S05.start"
+      }
+    },
+    {
+      "id": "mxtm.scene.compass",
+      "version": "v4",
+      "type": "code",
+      "path": "studio.js",
+      "sha256": "ff92b5b48b3de6e195a26ff00aab721fe1e112d400b7750d1155300204c1ca21",
+      "bytes": 14835,
+      "provenance": "Accepted Phase I original compass composition code",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Accepted Phase I; authorized Phase II reuse",
+        "creativeAcceptance": "Phase I technical baseline accepted only"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-compass-study-v2"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.phase2.compass.source",
+      "version": "v1",
+      "type": "image",
+      "path": "phase2/compass-accepted-source-20s.png",
+      "sha256": "cce482fd7aea6eff08552e30dfd130da11130acfc917721a6df9d8dc117549d1",
+      "bytes": 130608,
+      "provenance": "Exact decoded frame 480 at 20.000 seconds of accepted Phase I video",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-compass-study-v2"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.phase2.compass.backdrop",
+      "version": "v2",
+      "type": "image",
+      "path": "phase2/compass-layer-backdrop.png",
+      "sha256": "1630c689fe178e2ef2725a323f40576fe9c78fd0fd64f6be3d3c1a8b7db74032",
+      "bytes": 102951,
+      "provenance": "Derived layer from the exact Phase I frame for independent depth translation, not a new generated image",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-compass-study-v2"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.phase2.compass.foreground-dial",
+      "version": "v2",
+      "type": "image",
+      "path": "phase2/compass-layer-foreground-dial.png",
+      "sha256": "f1a634dad713c60cbf9ad130f9609f598dec2db148f00efc47bd473ddae7fc1a",
+      "bytes": 18558,
+      "provenance": "Derived layer from the exact Phase I frame for independent depth translation, not a new generated image",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-compass-study-v2"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.phase2.compass.middle-star",
+      "version": "v2",
+      "type": "image",
+      "path": "phase2/compass-layer-middle-star.png",
+      "sha256": "ab60f7f8ef69043b1a1c261c63c795d0d4c4a42d7efd1ab16facba7689430112",
+      "bytes": 135656,
+      "provenance": "Derived layer from the exact Phase I frame for independent depth translation, not a new generated image",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-compass-study-v2"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.phase2.compass.renderer",
+      "version": "v2",
+      "type": "code",
+      "path": "phase2/compass_parallax.py",
+      "sha256": "591b01f586bb496e60ab6bacab15e6f2394718b154d80fb261cbc6e9b6b19141",
+      "bytes": 6806,
+      "provenance": "Original three-layer parallax compositing script",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "approved-for-demo",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-compass-study-v2"
+      ],
+      "settings": {}
+    },
+    {
+      "id": "mxtm.phase2.compass.clip",
+      "version": "v2",
+      "type": "video",
+      "path": "phase2/MXTM-Phase-I-Compass-Parallax-Checkpoint-v2.mp4",
+      "sha256": "8394395f07b2957471373417b790cca46816f8fc67c094b632558e3e95c91c13",
+      "bytes": 129394,
+      "provenance": "4-second silent technical proof using accepted source frame; not Flow footage",
+      "visibility": "public-demo",
+      "permissions": "MXTM public proof only; no unrestricted redistribution right asserted",
+      "status": "qa-verified-owner-review-pending",
+      "approval": {
+        "authority": "Pirate First | MXTM",
+        "scope": "Authorized non-destructive Phase II procedural demonstration",
+        "creativeAcceptance": "pending owner review; does not authorize image or Flow generation"
+      },
+      "supersedes": null,
+      "rejections": [],
+      "lifecycle": "current",
+      "usedBy": [
+        "m003-phase2-compass-study-v2"
+      ],
+      "settings": {
+        "duration": 4,
+        "width": 360,
+        "height": 640,
+        "sourceTimeSec": 20,
+        "depthLayers": 3
+      }
+    }
+  ],
+  "productions": [
+    {
+      "id": "m003-phase2-procedural-v1",
+      "status": "technical-proof-owner-creative-review-pending",
+      "dependencies": [
+        {
+          "id": "mxtm.narration.m003",
+          "version": "v3",
+          "path": "narration.mp3",
+          "sha256": "ca7134d2579da97782bfc047734c1010a81197332a8e3d1fe44978c77c095cc1"
+        },
+        {
+          "id": "mxtm.music.m003",
+          "version": "v3",
+          "path": "music.mp3",
+          "sha256": "0ec3275a2870707d697a24341ed503980adf1f888fa34e68d1225356da80c95c"
+        },
+        {
+          "id": "mxtm.m003.phase1.master",
+          "version": "v2",
+          "path": "Motion-Studio-Demo.mp4",
+          "sha256": "f30bafe6bbdf45a2a16b46c190141c8f090b0398b69edf6acf7b28185a674e32"
+        },
+        {
+          "id": "mxtm.m003.narration.cues",
+          "version": "v1",
+          "path": "narration-cues.json",
+          "sha256": "7c68eb50d7379dd045bdd8b80fb16c078f019018e08c139e3ea73ca927564f00"
+        },
+        {
+          "id": "mxtm.m003.phase2.plan",
+          "version": "v1",
+          "path": "phase2/plan.json",
+          "sha256": "4cfd5e2ff847769127b2159f1a435ce749bbe13fb9ea472c8c85eea02a2fbc46"
+        },
+        {
+          "id": "mxtm.m003.phase2.renderer",
+          "version": "v1",
+          "path": "phase2/renderer.js",
+          "sha256": "12aa386c10287d9fe568dd1dd4b6a37ce0057cdc098789d496f644295735fe53"
+        },
+        {
+          "id": "mxtm.m003.phase2.render_proof",
+          "version": "v1",
+          "path": "phase2/render_proof.py",
+          "sha256": "b907c83ed1e94775c847cc91074f07807b802d35c59fe4429f5f29b41d87614b"
+        }
+      ],
+      "master": {
+        "id": "mxtm.m003.phase2.master",
+        "version": "v3",
+        "path": "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v3.mp4",
+        "sha256": "cbab8864bf01e612802c97699d55c098d404b0b5fc4c7371e1695cdaf760f6c8",
+        "bytes": 1924906
+      },
+      "presenter": "pending",
+      "gpt": "pending",
+      "flow": "pending",
+      "duration": 42
+    },
+    {
+      "id": "m003-phase2-compass-study-v2",
+      "status": "technical-proof-owner-creative-review-pending",
+      "dependencies": [
+        {
+          "id": "mxtm.m003.phase1.master",
+          "version": "v2",
+          "path": "Motion-Studio-Demo.mp4",
+          "sha256": "f30bafe6bbdf45a2a16b46c190141c8f090b0398b69edf6acf7b28185a674e32"
+        },
+        {
+          "id": "mxtm.scene.compass",
+          "version": "v4",
+          "path": "studio.js",
+          "sha256": "ff92b5b48b3de6e195a26ff00aab721fe1e112d400b7750d1155300204c1ca21"
+        },
+        {
+          "id": "mxtm.phase2.compass.source",
+          "version": "v1",
+          "path": "phase2/compass-accepted-source-20s.png",
+          "sha256": "cce482fd7aea6eff08552e30dfd130da11130acfc917721a6df9d8dc117549d1"
+        },
+        {
+          "id": "mxtm.phase2.compass.backdrop",
+          "version": "v2",
+          "path": "phase2/compass-layer-backdrop.png",
+          "sha256": "1630c689fe178e2ef2725a323f40576fe9c78fd0fd64f6be3d3c1a8b7db74032"
+        },
+        {
+          "id": "mxtm.phase2.compass.foreground-dial",
+          "version": "v2",
+          "path": "phase2/compass-layer-foreground-dial.png",
+          "sha256": "f1a634dad713c60cbf9ad130f9609f598dec2db148f00efc47bd473ddae7fc1a"
+        },
+        {
+          "id": "mxtm.phase2.compass.middle-star",
+          "version": "v2",
+          "path": "phase2/compass-layer-middle-star.png",
+          "sha256": "ab60f7f8ef69043b1a1c261c63c795d0d4c4a42d7efd1ab16facba7689430112"
+        },
+        {
+          "id": "mxtm.phase2.compass.renderer",
+          "version": "v2",
+          "path": "phase2/compass_parallax.py",
+          "sha256": "591b01f586bb496e60ab6bacab15e6f2394718b154d80fb261cbc6e9b6b19141"
+        }
+      ],
+      "master": {
+        "id": "mxtm.phase2.compass.clip",
+        "version": "v2",
+        "path": "phase2/MXTM-Phase-I-Compass-Parallax-Checkpoint-v2.mp4",
+        "sha256": "8394395f07b2957471373417b790cca46816f8fc67c094b632558e3e95c91c13",
+        "bytes": 129394
+      },
+      "duration": 4,
+      "role": "narration-relevant silent B-roll study; no automatic replacement of complete film"
+    }
+  ],
+  "release_files": {
+    "phase2/CAMERA-AND-APPROVAL-QA.md": "fee2defe2325f96dac5d8f627a033d2b9c657e4e614936c16d03282a06a4dc6b",
+    "phase2/DIRECTOR-STORYBOARD.md": "c28fa64a2cc81802e5934cc710db82fed6f0beeeb2bfee7822f41940b259768f",
+    "phase2/FLOW-INVENTORY.json": "4bbc36fc5f22850ff6f5185ff3d7f99aa350e1564c3d7d6f171fa0fa63f91377",
+    "phase2/FLOW-SHOT-PACKAGES.md": "3b95b90ea282a5762d16daa6199dea17d449c0302e33c47887b2ab796706f15c",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v1-Contact.jpg": "796fdbc60c9ccdaed1ea017d82a698aeca096d9d2b2cc77f01257d0694a38ab5",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v1-Preview-QA.json": "5b9065526d513e60ab5cf45920b977ce20ac5fc49f5d163c6229d2ff943d8b97",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v1-QA.json": "da7a20ec3d7af68c69668ba89c3d9dd342ff49399a8575fc7bdd644a795c6e0c",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v1.mp4": "6787f820ab09de81656a64617d506412fbad6e935bcf717772f4e4e72c30cd88",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v2-Contact.jpg": "b312b82b2be7433007019f45b1332955c2b3ec286525e8ab441992d6a7772e93",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v2-QA.json": "1b95e7a06a892fc58f26296519e1478e239c344d12be5e3493d99ea960c4bc8e",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v2.mp4": "bdee92762908b0045cd80a38acdf771fd3ac73006f786f15cffec1563f48dbfa",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v3-Contact.jpg": "9aa4f97603204272d554886d1bc24b4a54001480f53d55e60cc2210927402b71",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v3-QA.json": "c985045a92921cc5ba40b66be42ddae0060f3f1af8fbfe505a4d56656b59c29c",
+    "phase2/MXTM-Mandate-003-Phase-II-Parallax-Proof-v3.mp4": "cbab8864bf01e612802c97699d55c098d404b0b5fc4c7371e1695cdaf760f6c8",
+    "phase2/MXTM-Phase-I-Compass-Parallax-Checkpoint-v1.mp4": "5f28da628b0361fe8ff372afbf62c737400d59bfdc005a1342600c0a7c6feca8",
+    "phase2/MXTM-Phase-I-Compass-Parallax-Checkpoint-v2.mp4": "8394395f07b2957471373417b790cca46816f8fc67c094b632558e3e95c91c13",
+    "phase2/PHASE-II-INTELLIGENCE.md": "60350409d8abd301efb150e291ae44178bd2d0d599200690ebf2784997c2837e",
+    "phase2/PHASE-II-QUALITY.md": "19b23d34e875c3b0093ef2dfec6693137b1395937da6a42870dff746e2b425aa",
+    "phase2/README.md": "f333f6dfbe91f01d0dc3ef378d1e6d8ffd7cc8b26d5d08faee09c777b8709b37",
+    "phase2/RENDERER.md": "a8d7fba54cdcb32989c7e49b2af99d26ab80e26b223b601a31a4cc4d9c1b16e7",
+    "phase2/TAILOR-REUSE.md": "85c392032d89d16ad4f2cc046c0fab8bdf092135f468cdd230a99f2e70ce4345",
+    "phase2/build_release_registry.py": "84f0d07162464cc30711d9f7e68dbb2c466ebc29455b0290c153945ebe858272",
+    "phase2/compass-accepted-source-20s.png": "cce482fd7aea6eff08552e30dfd130da11130acfc917721a6df9d8dc117549d1",
+    "phase2/compass-layer-backdrop.png": "1630c689fe178e2ef2725a323f40576fe9c78fd0fd64f6be3d3c1a8b7db74032",
+    "phase2/compass-layer-foreground-dial.png": "f1a634dad713c60cbf9ad130f9609f598dec2db148f00efc47bd473ddae7fc1a",
+    "phase2/compass-layer-middle-star.png": "ab60f7f8ef69043b1a1c261c63c795d0d4c4a42d7efd1ab16facba7689430112",
+    "phase2/compass-parallax-checkpoint-qa.json": "53cbba122e1bd713a2fb7551f9b70be53f9d7796b24279762a72a19b4a98b7e3",
+    "phase2/compass-parallax-checkpoint-v2-qa.json": "3853d28dd0d3795ee2bc6d7c49c42cc247da9d38404ada70acc10774169a2d2f",
+    "phase2/compass-parallax-contact.jpg": "23d0d92164a227fb049de09e147110ef5a975ee159fb065b8c42a9cd11e72373",
+    "phase2/compass-parallax-v2-contact.jpg": "31d98e5a06f18aa9aedd37c39798a795a6bf86858ee42a71662203d9fe2fb532",
+    "phase2/compass_parallax.py": "591b01f586bb496e60ab6bacab15e6f2394718b154d80fb261cbc6e9b6b19141",
+    "phase2/director-device-export-qa.json": "a40df185bcf14b763e3cc1e16177159d70d6eec3b9527338dae4c91c8b9a09eb",
+    "phase2/director-flow-inventory-mobile.jpg": "abd603c61682566e44d8d11e3596612cf70a45c0f3c0b2439be8d3459b6632db",
+    "phase2/director-mobile-qa.jpg": "a801a9ce36b0c5bf258f8f882d38474a9742cf47a7b26beda46ae77d1e87988f",
+    "phase2/director-qa.json": "253f01c8d4e2bbc66624e080c27e91540642b67750b7baa7819c8fff2d90cf03",
+    "phase2/director.css": "f073ff9eeeda969a29ec3e6231ef753c137de5ad30cdf5c1c488d8d892ce8f21",
+    "phase2/director.js": "dd996d94d344e232c6880f84086447cec520691549e01ef16863ada33e51cd3e",
+    "phase2/index.html": "92430dc8ff3f85e2771618e8c5ae9e3f719a6a1527e6cddaa3b1d907c570be82",
+    "phase2/plan.json": "4cfd5e2ff847769127b2159f1a435ce749bbe13fb9ea472c8c85eea02a2fbc46",
+    "phase2/release-ui-qa.json": "7e8f2f34228d82fa9c019e3867fec1278f60e8517114bfb65214eeabc7c4a1b4",
+    "phase2/render_proof.py": "b907c83ed1e94775c847cc91074f07807b802d35c59fe4429f5f29b41d87614b",
+    "phase2/renderer-attribution-qa.txt": "82235dccf00f2cc7615d260147631b6aae764ed4f4e735e87994917dd52812a1",
+    "phase2/renderer.js": "12aa386c10287d9fe568dd1dd4b6a37ce0057cdc098789d496f644295735fe53",
+    "phase2/test_director.py": "a18deaa967f994854779f17bc9fd2561eae9cadc6cc0330356af058e8e95e1fe",
+    "phase2/test_director_export.py": "34944b0df6427a0b05caeaf680c6fcc5cd96232db3e2777ec79973dc958f8c6b",
+    "phase2/test_release.py": "041cbd4a1ddeb1d64846c99f3d017ff6268b44ff57679b83691a3023e6a2ad6e",
+    "phase2/test_release_ui.py": "c7301d484ae098f605bbdfd67cf637b675a7cdb0472d1fd48d40c3cc626dcd1c",
+    "phase2/test_renderer.py": "e4f9c4ad2c646221ed3ed3c57cdf0d1870e41b7cdf3c118ffccdd0657262711d",
+    "phase2/verify_release.py": "87a6e6ee695c483189ad171750336b38a08e3e7a20ed4763909927ae034b5fe1"
+  },
+  "public_scope": "Review only; no private identifiers, secrets or restricted footage"
+}

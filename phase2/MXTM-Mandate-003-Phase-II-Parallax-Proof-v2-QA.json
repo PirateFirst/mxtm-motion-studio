@@ -1,0 +1,116 @@
+{
+  "refinement": [
+    "Raised source label type size for small mobile screens.",
+    "Renderer now distinguishes an approved moving clip from a single-plane move on an approved still. Neither is presented as authored parallax."
+  ],
+  "visualMethod": "Original procedural 2.5D parallax geometry; no authorized presenter, GPT image or Flow clip integrated",
+  "inputs": {
+    "rendererSha256": "b62e90f6bb56dadb3d5239f31d0e45535c858ddcdc84438a68fedca391ca9807",
+    "planSha256": "4cfd5e2ff847769127b2159f1a435ce749bbe13fb9ea472c8c85eea02a2fbc46",
+    "retainedOriginalMasterSha256": "f30bafe6bbdf45a2a16b46c190141c8f090b0398b69edf6acf7b28185a674e32"
+  },
+  "tests": {
+    "deterministic_frame_at_same_timestamp": true,
+    "each_shot_moving_and_nonblank": true,
+    "each_shot_uses_four_procedural_depth_layers": true,
+    "cue_overlay_samples_choose_correct_shots": true,
+    "shots_contiguous_for_exact_42_seconds": true,
+    "no_browser_errors": true,
+    "identical_compressed_aac_audio_payload": true,
+    "original_master_unmodified": true,
+    "video_h264_bt709_phone_safe": true,
+    "exact_video_frame_count_and_audio_video_duration": true,
+    "full_container_decode": true
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 8.219,
+      "sampleSeconds": [
+        1.973,
+        5.835
+      ],
+      "meanPixelDifference": 4.481,
+      "stddev": 42.87,
+      "shotId": "S01",
+      "source": "procedural_parallax",
+      "layers": 4,
+      "progress": 0.24005353449324737
+    },
+    {
+      "id": "S02",
+      "start": 8.219,
+      "end": 16.587,
+      "sampleSeconds": [
+        10.227,
+        14.16
+      ],
+      "meanPixelDifference": 7.361,
+      "stddev": 40.495,
+      "shotId": "S02",
+      "source": "procedural_parallax",
+      "layers": 4,
+      "progress": 0.23996175908221806
+    },
+    {
+      "id": "S03",
+      "start": 16.587,
+      "end": 24.251,
+      "sampleSeconds": [
+        18.426,
+        22.028
+      ],
+      "meanPixelDifference": 7.79,
+      "stddev": 38.689,
+      "shotId": "S03",
+      "source": "procedural_parallax",
+      "layers": 4,
+      "progress": 0.23995302713987451
+    },
+    {
+      "id": "S04",
+      "start": 24.251,
+      "end": 31.552,
+      "sampleSeconds": [
+        26.003,
+        29.435
+      ],
+      "meanPixelDifference": 4.266,
+      "stddev": 40.424,
+      "shotId": "S04",
+      "source": "procedural_parallax",
+      "layers": 4,
+      "progress": 0.2399671277907135
+    },
+    {
+      "id": "S05",
+      "start": 31.552,
+      "end": 42.0,
+      "sampleSeconds": [
+        34.06,
+        38.97
+      ],
+      "meanPixelDifference": 6.982,
+      "stddev": 40.065,
+      "shotId": "S05",
+      "source": "procedural_parallax",
+      "layers": 4,
+      "progress": 0.24004594180704467
+    }
+  ],
+  "master": {
+    "filename": "MXTM-Mandate-003-Phase-II-Parallax-Proof-v2.mp4",
+    "width": 360,
+    "height": 640,
+    "fps": 24,
+    "duration": 42,
+    "bytes": 1940941,
+    "sha256": "bdee92762908b0045cd80a38acdf771fd3ac73006f786f15cffec1563f48dbfa",
+    "baselineAudioStreamSha256": "SHA256=31fd2911fa9264c6a4b560e023f3b5be5bd9494f28f4e21d544740b7f544eb35",
+    "proofAudioStreamSha256": "SHA256=31fd2911fa9264c6a4b560e023f3b5be5bd9494f28f4e21d544740b7f544eb35"
+  },
+  "elapsedSeconds": 22.05,
+  "passed": 11,
+  "total": 11
+}

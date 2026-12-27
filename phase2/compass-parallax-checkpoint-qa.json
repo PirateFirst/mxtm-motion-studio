@@ -1,0 +1,105 @@
+{
+  "file": "MXTM-Phase-I-Compass-Parallax-Checkpoint-v1.mp4",
+  "sha256": "5f28da628b0361fe8ff372afbf62c737400d59bfdc005a1342600c0a7c6feca8",
+  "scope": "Technical acceptance only; silent B-roll intended under its existing Phase I narration; not public release or presenter approval. No Flow, GPT image or new soundtrack.",
+  "model": "Separate depth planes with a fully retouched source sky; exact source RGB encoded in foreground and midground mattes before encoding; approved source typography held fixed.",
+  "source": {
+    "asset": "mxtm.scene.compass",
+    "version": "v4",
+    "authorization": "approved technical demo, not an unrestricted public reuse grant",
+    "retainedPhaseIMaster": "../Motion-Studio-Demo.mp4",
+    "retainedPhaseIMasterSha256": "f30bafe6bbdf45a2a16b46c190141c8f090b0398b69edf6acf7b28185a674e32",
+    "sourceFrameTimeSeconds": 20.0,
+    "zeroBasedFrame": 480,
+    "sourceExtractedPng": "compass-accepted-source-20s.png",
+    "sourceExtractedPngSha256": "cce482fd7aea6eff08552e30dfd130da11130acfc917721a6df9d8dc117549d1",
+    "registeredCodeSha256": "ff92b5b48b3de6e195a26ff00aab721fe1e112d400b7750d1155300204c1ca21"
+  },
+  "narrationPlacement": {
+    "shot": "S03",
+    "alignmentSeconds": 20.0,
+    "cue": "A single timeline conducts the typography, the camera, the light, the voice and the music."
+  },
+  "output": {
+    "codec_name": "h264",
+    "width": 360,
+    "height": 640,
+    "r_frame_rate": "24/1",
+    "nb_frames": "96",
+    "duration": "4.000000",
+    "color_space": "bt709"
+  },
+  "layerPixelCounts": {
+    "mid_compass": 4609,
+    "foreground_dial": 929
+  },
+  "sampledMotion": [
+    {
+      "frame": 0,
+      "camera": [
+        -11.0,
+        4.0,
+        0.0
+      ],
+      "translations": {
+        "backdrop": [
+          -1.76,
+          0.64
+        ],
+        "mid_compass": [
+          -7.7,
+          2.8
+        ],
+        "foreground_ring": [
+          -14.74,
+          5.36
+        ]
+      }
+    },
+    {
+      "frame": 48,
+      "camera": [
+        0.17367779559702612,
+        -0.06315556203528239,
+        0.07618416678816155
+      ],
+      "translations": {
+        "backdrop": [
+          0.028,
+          -0.01
+        ],
+        "mid_compass": [
+          0.122,
+          -0.044
+        ],
+        "foreground_ring": [
+          0.233,
+          -0.085
+        ]
+      }
+    },
+    {
+      "frame": 95,
+      "camera": [
+        11.0,
+        -4.0,
+        0.15
+      ],
+      "translations": {
+        "backdrop": [
+          1.76,
+          -0.64
+        ],
+        "mid_compass": [
+          7.7,
+          -2.8
+        ],
+        "foreground_ring": [
+          14.74,
+          -5.36
+        ]
+      }
+    }
+  ],
+  "verifiedFullDecode": true
+}

@@ -1,0 +1,250 @@
+{
+  "variant": "demo",
+  "tests": {
+    "viewport_360_no_horizontal_overflow": true,
+    "viewport_390_no_horizontal_overflow": true,
+    "viewport_430_no_horizontal_overflow": true,
+    "viewport_1280_no_horizontal_overflow": true,
+    "chapter_seek": true,
+    "restart": true,
+    "production_selection": true,
+    "browser_encoder": true,
+    "sample_frames_nonblank": true,
+    "sample_motion": true,
+    "deterministic_frame": true,
+    "no_page_errors": true,
+    "title_fit_measurement": true,
+    "video_dimensions": true,
+    "video_duration": true,
+    "audio_duration_match": true,
+    "full_decode": true
+  },
+  "frames": [
+    {
+      "t": 0,
+      "sha256": "a51dd5c7d4328eda77b297b5c2bbf2554369478951baa5f079563516ee7820aa",
+      "stddev": 43.925,
+      "blank": false
+    },
+    {
+      "t": 0.1,
+      "sha256": "086ebb60c92b53f8737caf617a4b3acf29be0f9bed6bc27100d136aeee0fb34d",
+      "stddev": 44.611,
+      "blank": false,
+      "difference_mean": 2.45
+    },
+    {
+      "t": 0.25,
+      "sha256": "d19bef11d9997acc3dc557f962f9c348e5980a528d21b953b4a1346173a200c2",
+      "stddev": 47.827,
+      "blank": false,
+      "difference_mean": 8.24
+    },
+    {
+      "t": 0.5,
+      "sha256": "f1b6be563ce716761155a4962205fe133395610401367e56e95c114fd9c0426c",
+      "stddev": 49.991,
+      "blank": false,
+      "difference_mean": 6.88
+    },
+    {
+      "t": 1.5,
+      "sha256": "3354d3372d87d4972be79e266086d441595b3c5598ce879bf9129211853fc5d2",
+      "stddev": 50.045,
+      "blank": false,
+      "difference_mean": 2.85
+    },
+    {
+      "t": 3.0,
+      "sha256": "4b90cd9db16d11364790872bf338f3de1c1a26d4c0aa547eb500b2a1b62efc0c",
+      "stddev": 50.057,
+      "blank": false,
+      "difference_mean": 3.23
+    },
+    {
+      "t": 8.318999999999999,
+      "sha256": "7ca7ed6655013ea2a674e97360aef75f83bd0bed7058926bcb73aa46588b32dc",
+      "stddev": 40.65,
+      "blank": false,
+      "difference_mean": 20.63
+    },
+    {
+      "t": 9.719,
+      "sha256": "8b2135cca9e364a2fceba3d0d04b0a5f9f229880fe55e88b13958dca27c8fcd9",
+      "stddev": 43.855,
+      "blank": false,
+      "difference_mean": 13.09
+    },
+    {
+      "t": 11.219,
+      "sha256": "3fb8bf42f572c14eba48e5d66f2fcc9e7a91ef70a4b50161f09760458fbc2cb0",
+      "stddev": 43.61,
+      "blank": false,
+      "difference_mean": 7.42
+    },
+    {
+      "t": 16.687,
+      "sha256": "20fc861f078011a57cf8102a59337076c825e4973222d563d31bfc98f135d3ea",
+      "stddev": 37.968,
+      "blank": false,
+      "difference_mean": 16.85
+    },
+    {
+      "t": 18.087,
+      "sha256": "b15fc1a9dbe9713843793583cbdbccceca80763d178f9065328822c94cfcd453",
+      "stddev": 42.218,
+      "blank": false,
+      "difference_mean": 10.8
+    },
+    {
+      "t": 19.587,
+      "sha256": "e7534bac26e8c9e52b7b1b271e9281cbf25fd45ac7e068bcfecfc6a0c5fc9b7e",
+      "stddev": 42.864,
+      "blank": false,
+      "difference_mean": 3.4
+    },
+    {
+      "t": 24.351000000000003,
+      "sha256": "f03804f8d7524d263f305adb4d844a4d3b64cbfd994670292c5e88eebce4830b",
+      "stddev": 40.282,
+      "blank": false,
+      "difference_mean": 14.42
+    },
+    {
+      "t": 25.751,
+      "sha256": "5836f9e8f198886a8b3676fa30acd31c7c3fcc2e32b637f93e1f1998bc2cff46",
+      "stddev": 45.065,
+      "blank": false,
+      "difference_mean": 11.62
+    },
+    {
+      "t": 27.251,
+      "sha256": "5afd1fa482b8512bdd18295f2114e5643d3eac74bf4a42fa7ef032f34d71ac96",
+      "stddev": 45.033,
+      "blank": false,
+      "difference_mean": 3.17
+    },
+    {
+      "t": 31.652,
+      "sha256": "368369ef1267e8cb384e321ce2cc8e9194e3007b78af27a7e473b829adf52277",
+      "stddev": 38.083,
+      "blank": false,
+      "difference_mean": 14.71
+    },
+    {
+      "t": 33.052,
+      "sha256": "940ca599d51129f0c6626c5e02f904793029aeddf269650c8f6e36ad51184e93",
+      "stddev": 40.585,
+      "blank": false,
+      "difference_mean": 9.34
+    },
+    {
+      "t": 34.552,
+      "sha256": "78b88876d044b29539db218b68e41b510598ac44e41d2321f0c80f931c5923e0",
+      "stddev": 40.308,
+      "blank": false,
+      "difference_mean": 4.18
+    },
+    {
+      "t": 41.95,
+      "sha256": "3e89c3c114d406a9c71dcebb1acdf1f2c61cd15ed53c2641582f175e84d14914",
+      "stddev": 38.722,
+      "blank": false,
+      "difference_mean": 3.3
+    }
+  ],
+  "defects": [
+    "Baseline v1: closing TECHNOLOGIES title clipped at right edge.",
+    "Baseline v1: initial title entrance too dim for mobile readability."
+  ],
+  "corrections": [
+    "v2: measureText using actual bold system font; title shrinks until width <=296px plus 24px margin.",
+    "v2: minimum 80% title opacity with fast staggered entry; planned illuminated camera wipe at scene cuts."
+  ],
+  "limitations": [
+    "Identity and subjective cinematic quality require visual review.",
+    "No synthesized lip-sync; approved presenter source only.",
+    "No closed-tab browser rendering.",
+    "Presenter reference unavailable by owner direction; neutral compass opening with conspicuous pending status. No new likeness invented.",
+    "Device MP4 on tested Chromium contains VP9/Opus and may not be universally playable; verified H.264/AAC master is the compatibility fallback.",
+    "Physical Android device not available for test; Android-like viewport controls exercised."
+  ],
+  "browser_mime_support": [
+    [
+      "video/mp4",
+      true
+    ],
+    [
+      "video/webm;codecs=vp8,opus",
+      true
+    ]
+  ],
+  "master": {
+    "name": "Motion-Studio-Demo.mp4",
+    "bytes": 2038819,
+    "sha256": "f30bafe6bbdf45a2a16b46c190141c8f090b0398b69edf6acf7b28185a674e32",
+    "fps": 24,
+    "duration": 42
+  },
+  "elapsed_seconds": 33.66,
+  "passed": 17,
+  "total": 17,
+  "baseline_preserved": {
+    "name": "Motion-Studio-Demo.mp4",
+    "bytes": 2087429,
+    "sha256": "8e2bf2d8351f86ad27e3f9538c7094317ecee036dae214aac74e71882bcf3bc4",
+    "fps": 24,
+    "duration": 42
+  },
+  "registry_regressions": {
+    "passed": 6,
+    "total": 6,
+    "defect": "Prototype registry could implicitly approve altered bytes and replace prior production records.",
+    "correction": "Read-only default exact-hash verification; separate explicit register, approve and bind; historical exact versions remain resolvable, new selection requires current approved versions.",
+    "baseline_archive": "Baseline master, source, manifest, registry, QA and audio retained."
+  },
+  "device_export": {
+    "filename": "MXTM-Motion-Studio-demo.mp4",
+    "bytes": 3508014,
+    "duration": "41.990833",
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "vp9",
+        "width": 360,
+        "height": 640,
+        "duration": "41.990833"
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "opus",
+        "width": null,
+        "height": null,
+        "duration": "41.922104"
+      }
+    ],
+    "decode": true,
+    "status": "Generated MP4 on this device. "
+  },
+  "selected_browser": {
+    "name": "@sparticuz/chromium",
+    "version": "158.0.1",
+    "package_license": "MIT (Chromium has separate included notices)",
+    "tarball_sha256": "7501f4d7659320a25c86568246c2ca87f5517860fb4af0e165d67c2e940fb84e",
+    "integration": "ephemeral test runner only; not shipped in browser demo"
+  },
+  "baseline_archive": {
+    "name": "Motion-Studio-Baseline-v1.zip",
+    "sha256": "353dd09dad323ad09a3191ec70a50f8f6abd2fa9be38f107fc084dcb242cb215",
+    "bytes": 3203643,
+    "verified_entries": 9
+  },
+  "production_versioning": "Baseline m003-baseline-v1 is preserved and hash-verified. Corrected master is m003-demo-v2. Release metadata ID renamed after rendering only; exact rendered scene, timing and dependency data are unchanged. Original rendering manifest SHA256 64a7828f4ae0764497a9a74b726f7cca8dcb23416023d39d1a76cc808007e2bb.",
+  "release_manifest_sha256": "cd26773a1550a2653f2977ac4c800f4f9580f8b9de189960d3eb4f623f15a13a",
+  "browser_registry_enforcement": {
+    "preview_tests": 13,
+    "total": 13,
+    "all_19_sampled_frames_identical_after_validation_only_change": true,
+    "details": "Checks approved, exact current public registry record and hash for each manifest dependency; presenter file loads only if bound to approved exact version. Prior renderer preserved as studio-render-v2.js."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "filename": "MXTM-Motion-Studio-demo.mp4",
+  "bytes": 3508014,
+  "duration": "41.990833",
+  "streams": [
+    {
+      "codec_type": "video",
+      "codec_name": "vp9",
+      "width": 360,
+      "height": 640,
+      "duration": "41.990833"
+    },
+    {
+      "codec_type": "audio",
+      "codec_name": "opus",
+      "width": null,
+      "height": null,
+      "duration": "41.922104"
+    }
+  ],
+  "decode": true,
+  "status": "Generated MP4 on this device. "
+}

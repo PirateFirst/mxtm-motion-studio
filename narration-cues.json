@@ -1,0 +1,36 @@
+{
+  "voice": "Kokoro am_michael v1.0; Pirate First narration, speed 1.2",
+  "duration": 41.541,
+  "scenes": [
+    {
+      "title": "The atelier that learns to move",
+      "spoken": "A workshop is not defined by the tools it possesses, but by what it can do with them. Welcome to the MXTM Motion Studio.",
+      "start": 0.0,
+      "end": 8.219
+    },
+    {
+      "title": "A repository becomes a workshop",
+      "spoken": "Here, a script becomes a sequence. A sequence becomes a scene. And a scene becomes a film, composed from instruments we already own.",
+      "start": 8.219,
+      "end": 16.587
+    },
+    {
+      "title": "Memory in motion",
+      "spoken": "A single timeline conducts the typography, the camera, the light, the voice and the music. Every frame has a purpose.",
+      "start": 16.587,
+      "end": 24.251
+    },
+    {
+      "title": "The improvement loop",
+      "spoken": "When a production fails, we preserve the lesson. When it succeeds, we preserve the technique. The next film inherits both.",
+      "start": 24.251,
+      "end": 31.552
+    },
+    {
+      "title": "The atelier continues",
+      "spoken": "We are not trying to produce mediocrity faster. We are building an atelier that learns to move. MXTM Technologies. We are better at getting better faster.",
+      "start": 31.552,
+      "end": 41.541
+    }
+  ]
+}

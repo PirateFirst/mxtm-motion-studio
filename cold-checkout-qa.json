@@ -1,0 +1,10 @@
+{
+  "scope": "Cold flat public release checkout; no unpacked prior baseline or private files.",
+  "defect": "Historical baseline test depended on an uncommitted extracted directory.",
+  "correction": "Verify the archive SHA-256 and baseline manifest SHA-256; read four named flat members into a temporary directory and verify historical dependencies. Do not overwrite any master.",
+  "result": "PASS",
+  "registry_tests_passed": 6,
+  "registry_tests_total": 6,
+  "asset_manifest_verified": true,
+  "reusable_improvement": "Always run registry tests in a clean deployable checkout before final release."
+}

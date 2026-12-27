@@ -6,14 +6,14 @@
   "registry.json": "4759382b6580e492e3160ac65cb82a753f9c10341360a3dbda2f3eb96947c082",
   "registry.py": "83f246a18ffe3461e7738726811f40d61bd034506f1835905c5dc56a14681e86",
   "render.py": "cfdf3076d8ec3986c88b94f8f10040dbbe46e4bb9713244d5434a3d824b3efe3",
-  "test_registry.py": "61b226c13274d721bcb49cc3a6d7719f33a636d13d7a7e7e1df832795312d81a",
+  "test_registry.py": "366539d6cd31535c911c237859d67f1b3fd29daf8e45064ac6ff2c85bfdb21fa",
   "test_device_export.py": "b27b9de13c226820d36679fb5080888df7a8f1817d4af2eb8eb8cd457a4ddeae",
   "requirements.txt": "e24110fa1ea033664a15e295a65010ca1da3d430a2de997ec6a50accc2d5ae2d",
-  "README.md": "011320385dba4c7506cbe4581ad68133c61ae96350c5c5091a49d72144e38de5",
+  "README.md": "2150f7b00d03f1b8d6eefc64bec32cb763cd128e11db5ba2da6c36d0ca17e155",
   "REPOSITORY-INTELLIGENCE.md": "78923daac5a6c248fc681b98a28d70154918d5654431dbacb6d2dccc0b657585",
   "PROVENANCE.json": "a38082a7da77a57b941d94a1f357d03f4305f00bcd451db6fddf5b99484aceb5",
   "VOICE-AND-SCORE.md": "623c03334fe179b018598be998a1a885866fe83e2434d0238d9d18b4ca281754",
-  "ANDROID-ACCEPTANCE.md": "396a6fa61c7a6a05e821fe89fc4286717db460f5b7973847d2857f92718ebbab",
+  "ANDROID-ACCEPTANCE.md": "c88f6b2c840d7ab79b51d78f5aca61b31b575f80313344f2e9cfd4a7ed2af483",
   "generate_narration.py": "ec87bfa77110505c4c701222b1520cd4a3b6e82d0d4fed4a2e5b36b703746b9a",
   "generate_score.py": "960610143e0ea5369688303922a87b1f15a563ad8c2af302b26beb84377de085",
   "transcript.txt": "f34adef4b2cde4ef148797d5d98d594c595fd50f3f0db5f4f910dd1a7bdf4120",
@@ -27,5 +27,6 @@
   "independent-qa.json": "a1131f6c4e677c8f38eeeaf0e2561263e68968bffb3721c8d6895bc3da21fbb2",
   "mobile-preview.jpg": "ac145e6128d3c1bd216046663ad998bb146b86edfab82fa27ee9ce5220e97bec",
   "Motion-Studio-Baseline-v1.zip": "353dd09dad323ad09a3191ec70a50f8f6abd2fa9be38f107fc084dcb242cb215",
-  "studio-render-v2.js": "a0327d9622c465c07a9381d2c97a62d623e0c063d9d9d6d768989f6634b6ea3c"
+  "studio-render-v2.js": "a0327d9622c465c07a9381d2c97a62d623e0c063d9d9d6d768989f6634b6ea3c",
+  "cold-checkout-qa.json": "37fdc3a41979603368b617848b1f2572916fbeeb7bdbbffc2838071af55fa375"
 }

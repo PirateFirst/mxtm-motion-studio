@@ -1,4 +1,4 @@
-import copy,hashlib,json,tempfile,unittest
+import copy,hashlib,json,tempfile,unittest,zipfile
 from pathlib import Path
 from registry import *
 class RegistryTests(unittest.TestCase):
@@ -20,9 +20,18 @@ class RegistryTests(unittest.TestCase):
    self.assertEqual(a['status'],'pending');self.assertIsNone(a['approval'])
    with self.assertRaises(ValueError):approve(self.reg,p,a['id'],a['version'],'0'*64,'owner','demo','public demo')
  def test_historical_baseline(self):
-  m=json.loads((P/'baseline-v1/manifest.json').read_text())
-  self.assertTrue(verify_manifest(self.reg,m,P/'baseline-v1',new=False))
-  with self.assertRaises(ValueError):verify_manifest(self.reg,m,P/'baseline-v1',new=True)
+  baseline=next(x for x in self.reg['productions'] if x['id']=='m003-baseline-v1')
+  archive=P/baseline['archive']
+  self.assertEqual(digest(archive),baseline['archive_sha256'])
+  with tempfile.TemporaryDirectory() as tmp,zipfile.ZipFile(archive) as z:
+   root=Path(tmp)
+   # Only named, validated flat entries; never extract arbitrary paths.
+   for name in ['manifest.json','narration.mp3','music.mp3','studio.js']:
+    (root/name).write_bytes(z.read(name))
+   self.assertEqual(digest(root/'manifest.json'),baseline['manifest_sha256'])
+   m=json.loads((root/'manifest.json').read_text())
+   self.assertTrue(verify_manifest(self.reg,m,root,new=False))
+   with self.assertRaises(ValueError):verify_manifest(self.reg,m,root,new=True)
  def test_production_id_immutable(self):
   with self.assertRaises(ValueError):bind(self.reg,P,self.reg['productions'][0]['id'],'manifest.json')
 if __name__=='__main__':unittest.main()
